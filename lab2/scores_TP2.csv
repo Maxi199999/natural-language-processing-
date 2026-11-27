@@ -1,0 +1,4 @@
+model,f1_macro,time_s
+Naive Bayes,0.9183,7.1
+Logistic Regression,0.9121,7.1
+Linear SVM,0.9247,6.0
