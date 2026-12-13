@@ -1,0 +1,21 @@
+# environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.claude/
+
+# raw review texts are not committed: the split is reproducible from data/split_ids.json
+data/splits/*.csv
+
+# model weights (large; re-created by src/finetune.py)
+models/
+
+# never commit API keys
+.env
+
+# app input with raw review texts (re-created by: python src/app_data.py)
+data/app_reviews.csv
+
+# course brief (not ours to publish) and editor tooling
+NLP - MINI-PROJECT.docx
+.github/modernize/
