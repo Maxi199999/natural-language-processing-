@@ -19,3 +19,10 @@ data/app_reviews.csv
 # course brief (not ours to publish) and editor tooling
 NLP - MINI-PROJECT.docx
 .github/modernize/
+
+# model weights and training checkpoints anywhere
+*.bin
+*.safetensors
+*.pt
+checkpoint-*/
+.pytest_cache/

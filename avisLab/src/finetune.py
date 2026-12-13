@@ -9,7 +9,7 @@ Same method as notebooks/camembert_colab.ipynb (which produced the reported resu
 Run (from avisLab/):
     python src/finetune.py                         # camembert-base, 3 learning rates x 4 epochs (GPU recommended)
     python src/finetune.py --model cmarkea/distilcamembert-base --lrs 5e-5 --epochs 3 --max-len 128   # lighter, CPU
-    python src/finetune.py --debug                 # 300 training reviews, to check that everything runs
+    python src/finetune.py --debug                 # 300 train / 100 val / 100 test reviews, 1 lr x 1 epoch: checks that everything runs
 
 Writes results/camembert_history.csv, results/camembert_test_predictions.csv and a row of results/scores.csv.
 """
@@ -49,8 +49,11 @@ def main():
     splits = load_splits()
     for d in splits.values():
         d["text_bert"] = d["reader_review"].map(clean_text)
-    if args.debug:
+    if args.debug:   # tiny run to check the code path end to end (~5 min on CPU); nothing is saved
         splits["train"] = splits["train"].sample(300, random_state=SEED)
+        splits["validation"] = splits["validation"].sample(100, random_state=SEED)
+        splits["test"] = splits["test"].sample(100, random_state=SEED)
+        args.lrs, args.epochs = args.lrs[-1:], 1
 
     # distilcamembert uses the camembert-base vocabulary; this tokenizer needs no extra package
     tok = AutoTokenizer.from_pretrained("camembert-base")
@@ -119,7 +122,7 @@ def main():
     model = AutoModelForSequenceClassification.from_pretrained(args.model, num_labels=3)
     model.load_state_dict(best["state"]); model.to(device)
 
-    sample = splits["test"].sample(1000, random_state=SEED)
+    sample = splits["validation"].sample(min(1000, len(splits["validation"])), random_state=SEED)   # timing only: the test set is not touched again
     t0 = time.time(); predict(model, loader(sample, False)); infer_s = time.time() - t0
     pred = predict(model, test_dl)                      # test: used once
     y = splits["test"]["label"]

@@ -1,3 +1,3 @@
 model,macro_f1,accuracy,f1_negative,f1_neutral,f1_positive,val_macro_f1,train_time_s,selection_time_s,inference_1000_s,hardware,train_time_cpu_estimate_s
-TF-IDF + LogReg,0.4419,0.6028,0.22,0.3712,0.7345,0.4498,2.1023,158.3821,2.3867,laptop CPU,
-CamemBERT (fine-tuned),0.562,0.6782,0.4355,0.4683,0.7821,0.5625,,,178.1574,training: Colab T4 GPU; inference: laptop CPU,15091.9914
+TF-IDF + LogReg,0.4419,0.6028,0.22,0.3712,0.7345,0.4498,1.4938,142.5296,2.0315,laptop CPU,
+CamemBERT (fine-tuned),0.562,0.6782,0.4355,0.4683,0.7821,0.5625,,,165.3038,training: Colab T4 GPU; inference: laptop CPU,14286.2653

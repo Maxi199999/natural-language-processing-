@@ -4,9 +4,19 @@ NLP mini-project (ECE Paris, Master Data Science & AI). For the fictional bookst
 
 1. classifies the sentiment of a review into 3 classes (negative / neutral / positive), comparing a TF-IDF + logistic regression baseline with a fine-tuned CamemBERT;
 2. extracts the aspects a reader comments on (plot, characters, style, pacing) and their polarity with a local LLM (Qwen2.5-1.5B-Instruct);
-3. shows a one-minute summary sheet per book in a Gradio app: sentiment distribution, most cited aspects with their dominant polarity, and 3 representative excerpts with personal names pseudonymized.
+3. shows a one-minute summary sheet per book in a Gradio app: sentiment distribution, most cited aspects with their dominant polarity, and 3 representative excerpts with personal names pseudonymized;
+4. ends with a critical analysis (errors, biases, AI Act / GDPR) and a deployment recommendation.
 
-Data: [`Abirate/french_book_reviews`](https://huggingface.co/datasets/Abirate/french_book_reviews) (9,658 reviews). Labels from the rating: ≤ 2 negative, 2.5–3.5 neutral, ≥ 4 positive.
+Data: [`Abirate/french_book_reviews`](https://huggingface.co/datasets/Abirate/french_book_reviews) (9,658 reviews). Labels from the rating: ≤ 2 negative, 2.5–3.5 neutral, ≥ 4 positive. Split 70 / 15 / 15, stratified on the label, seed 42.
+
+## Deliverables
+
+| Deliverable | Where |
+|---|---|
+| Code + results | this repository (`src/`, `app/`, `notebooks/`, `results/`) |
+| Report (10 pages max, PDF) | `rapport/rapport.pdf` |
+| Slides (12 max) | `rapport/` |
+| 2-minute demo video | `demo/` *(to be recorded)* |
 
 ## Repository structure
 
@@ -21,24 +31,27 @@ avisLab/
 ├── src/
 │   ├── preprocess.py              # Lab 1 preprocessing, extended (negations kept)
 │   ├── data.py                    # loads the fixed split, writes results/scores.csv
-│   ├── baseline.py                # TF-IDF + logistic regression
-│   ├── finetune.py                # CamemBERT fine-tuning
+│   ├── baseline.py                # Mission 2: TF-IDF + logistic regression
+│   ├── finetune.py                # Mission 2: CamemBERT fine-tuning
 │   ├── aspects_llm.py             # Mission 3: LLM aspect extraction + Pydantic schema + metrics
-│   ├── app_data.py                # Mission 4: selects the books shown in the app, baseline sentiment, representativeness
+│   ├── app_data.py                # Mission 4: books shown in the app, baseline sentiment, representativeness
 │   ├── pseudonymize.py            # Mission 4: NER pseudonymization of personal names (CamemBERT-NER)
 │   ├── annotate.py                # terminal tool used for the manual annotation
 │   └── translate_reviews.py       # adds an English reading aid to the annotation file
 ├── notebooks/
-│   ├── projectnotebook.ipynb      # main notebook: exploration, models, evaluation, analyses
+│   ├── projectnotebook.ipynb      # main notebook: Missions 1-5 (exploration, models, evaluation, analyses)
 │   ├── camembert_colab.ipynb      # CamemBERT training on a Colab GPU (Mission 2)
 │   ├── llm_colab.ipynb            # LLM run on the 100 annotated reviews, Colab GPU (Mission 3)
 │   └── app_colab.ipynb            # CamemBERT sentiment + LLM aspects for the app reviews, Colab GPU (Mission 4)
-├── results/                       # scores.csv, predictions, LLM outputs
+├── results/                       # scores.csv (one row per model), predictions, LLM outputs and scores
 ├── app/app.py                     # Mission 4: Gradio summary-sheet app
-└── rapport/                       # report (PDF)
+├── rapport/                       # report (rapport.pdf) and slides
+└── demo/                          # 2-minute backup video of the app
 ```
 
 ## Installation
+
+Python 3.12.
 
 ```bash
 python -m venv .venv
@@ -46,38 +59,53 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-No API key is needed: the LLM runs locally.
+No API key is needed: every model (CamemBERT, Qwen2.5, CamemBERT-NER) runs locally and is downloaded from the Hugging Face Hub on first use.
 
 ## Reproducing the results
 
 Run everything from the `avisLab/` folder. The split is fixed (`data/split_ids.json`) and every script uses seed 42.
 
-| Step | Command | Time |
-|---|---|---|
-| Exploration, preprocessing, split, all analyses | open `notebooks/projectnotebook.ipynb` and *Run All* | ~15 min (CPU) |
-| Baseline TF-IDF + LogReg | `python src/baseline.py` | ~3 min (CPU) |
-| CamemBERT | `notebooks/camembert_colab.ipynb` on Colab (T4 GPU), or `python src/finetune.py` on a GPU | ~25 min (T4) / many hours (CPU) |
-| LLM aspects, zero-shot + few-shot | `notebooks/llm_colab.ipynb` on Colab, or `python src/aspects_llm.py --mode both` | ~15 min (T4) / ~2.5 h (CPU), outputs cached |
-| App data (books with ≥ 6 reviews) | `python src/app_data.py`, then `notebooks/app_colab.ipynb` on Colab | ~1 min (CPU) + ~40 min (T4) |
-| **Demo app** | `python app/app.py`, then open http://127.0.0.1:7860 | starts in ~15 s |
-
-Quick checks: `python src/baseline.py --quick` and `python src/finetune.py --debug` (results are not saved).
-
-The notebook reads the CamemBERT and LLM outputs from `results/`, so it does not need a GPU or a new LLM run.
-
-## Main results (test set, 1,445 reviews)
-
-| Model | macro-F1 | F1 neutral | Inference, 1,000 reviews (CPU) |
+| Mission | Step | Command | Time |
 |---|---|---|---|
-| TF-IDF + LogReg | 0.44 | 0.37 | a few seconds |
-| CamemBERT (fine-tuned) | 0.56 | 0.47 | ≈ 3 min |
+| 1–5 | Exploration, preprocessing, split, evaluation, error analysis, biases | open `notebooks/projectnotebook.ipynb` and *Run All* | ~15 min (CPU) |
+| 2 | Baseline TF-IDF + LogReg | `python src/baseline.py` | ~3 min (CPU) |
+| 2 | CamemBERT | `notebooks/camembert_colab.ipynb` on Colab (T4 GPU), or `python src/finetune.py` on a GPU | ~25 min (T4) / ≈ 4 h estimated (CPU) |
+| 3 | LLM aspects, zero-shot + few-shot | `notebooks/llm_colab.ipynb` on Colab, or `python src/aspects_llm.py --mode both` | ~15 min (T4) / ~2.5 h (CPU), outputs cached |
+| 4 | App data (books with ≥ 6 reviews) | `python src/app_data.py`, then `notebooks/app_colab.ipynb` on Colab | ~1 min (CPU) + ~40 min (T4) |
+| 4 | **Demo app** | `python src/app_data.py` once (writes `data/app_reviews.csv`, not committed), then `python app/app.py` and open http://127.0.0.1:7860 | starts in ~15 s |
 
-Full table: `results/scores.csv`. LLM aspect metrics: `results/llm_scores.csv`.
+Quick checks (nothing is saved): `python src/baseline.py --quick` (~1.5 min) and `python src/finetune.py --debug` (300 training reviews, 1 epoch, ~5 min on CPU).
+
+The notebook reads the CamemBERT and LLM outputs from `results/`, so it needs neither a GPU nor a new LLM run. The app reads `results/app_sentiment_camembert.csv` and `results/app_aspects.jsonl` (committed); without them it falls back to the baseline sentiment.
+
+## Main results
+
+**Sentiment (Mission 2, test set, 1,445 reviews)** — `results/scores.csv`
+
+| Model | macro-F1 | F1 neg. | F1 neutral | F1 pos. | Inference, 1,000 reviews (laptop CPU) |
+|---|---|---|---|---|---|
+| TF-IDF + LogReg (5-fold CV grid, `class_weight="balanced"`) | 0.44 | 0.22 | 0.37 | 0.73 | ≈ 2 s |
+| CamemBERT fine-tuned (lr 5e-5, 4 epochs, selected on validation) | **0.56** | 0.44 | 0.47 | 0.78 | ≈ 165 s |
+
+**Aspects (Mission 3, 100 hand-annotated test reviews, Qwen2.5-1.5B-Instruct)** — `results/llm_scores.csv`
+
+| Prompt | Detection macro-F1 | Polarity acc. on detected aspects | Invalid outputs | Time / review (T4) |
+|---|---|---|---|---|
+| zero-shot | 0.25 | 0.75 | 26 % | 4.7 s |
+| few-shot (5 examples from the train split) | **0.40** | 0.77 | 23 % | 3.3 s |
+
+**Critical analysis (Mission 5, `projectnotebook.ipynb` section 5)**
+
+- CamemBERT makes 465 errors on 1,445 test reviews; 85 % of them (395) are positive ↔ neutral confusions, and only 29 (6 %) are positive ↔ negative. About a third are plot summaries with no explicit opinion.
+- LLM few-shot: 64 % of the errors are invented aspects (on plot summaries, from character names, or a general "j'ai adoré" split into several aspects); 23 outputs fail the Pydantic validation; 27 of 116 extracts are not verbatim.
+- Biases (CamemBERT): lower macro-F1 for thrillers (0.42) and for authors not seen in training (0.54 vs 0.58); no clear effect of review length.
+- AI Act: minimal risk (not Annex III, not emotion recognition on biometric data), with the Art. 50 transparency duty if the sheets are published. GDPR: legitimate interest, minimisation, NER pseudonymisation of names, local processing (no transfer), retention limits, raw data not committed.
+- **Recommendation:** deploy CamemBERT for sentiment; use the LLM aspects only as an indicative signal checked by a human.
 
 ## Notes
 
 - The 13 empty reviews of the dataset are removed in the same way for every model.
 - The test set is used once per model, for the final evaluation. Model selection uses cross-validation (baseline) or the validation set (CamemBERT).
 - Few-shot examples for the LLM come from the training set, never from the 100 annotated test reviews.
-- App: everything is precomputed except the pseudonymization (NER, ~0.1 s per excerpt). Only books with ≥ 6 reviews are offered (most books have a single review). The app's CamemBERT also predicts reviews it was trained on (≈ 70 % of the app reviews are in the train split), so its sentiment distribution is slightly optimistic compared with the test scores. Pseudonymization: PER entities, the book's author, and single capitalized MISC words (fictional first names are often tagged MISC) are replaced; this can occasionally hide a non-name.
+- App: everything is precomputed except the pseudonymization (NER, ~0.1 s per excerpt). Only books with ≥ 6 reviews are offered (73 books, 637 reviews; most books have a single review). About 70 % of the app reviews are in the train split, so the app's sentiment distribution is slightly optimistic compared with the test scores. Pseudonymization replaces PER entities, the book's author, and single capitalized MISC words (fictional first names are often tagged MISC); this can occasionally hide a non-name.
 - Use of generative AI tools is declared in an appendix of the report.
