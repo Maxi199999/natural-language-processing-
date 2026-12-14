@@ -18,4 +18,4 @@ ipykernel==7.4.0      # to run the notebooks
 protobuf==7.37.0
 gradio==6.33.0
 sacremoses==0.2.0     # Marian tokenizer (src/translate_reviews.py)
-markdown==3.11.4    # report build (rapport/build.py)
+markdown==3.11.4    # report build (report/source/build.py)

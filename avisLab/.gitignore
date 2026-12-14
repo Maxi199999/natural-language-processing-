@@ -16,9 +16,8 @@ models/
 # app input with raw review texts (re-created by: python src/app_data.py)
 data/app_reviews.csv
 
-# course brief (not ours to publish) and editor tooling
+# course brief (not ours to publish)
 NLP - MINI-PROJECT.docx
-.github/modernize/
 
 # model weights and training checkpoints anywhere
 *.bin
@@ -26,3 +25,7 @@ NLP - MINI-PROJECT.docx
 *.pt
 checkpoint-*/
 .pytest_cache/
+
+# report, slides and speaker script: submitted on the course platform, not versioned
+report/
+rapport/

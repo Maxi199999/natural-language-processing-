@@ -268,6 +268,51 @@ def evaluate(gold: pd.DataFrame, raw: pd.DataFrame) -> dict:
     return {"summary": summary, "per_aspect": per_aspect, "details": details}
 
 
+# ---------------------------------------------------------------- Bootstrap (shared with report/check_numbers.py)
+def detection_counts(gold: dict[int, dict[str, str]], pred: dict[int, dict[str, str]]):
+    """Per review (sorted gold ids) and aspect: (tp, fp, fn) 0/1 arrays of shape (n_reviews, 4).
+    A review missing from `pred` counts as 'no aspect'."""
+    import numpy as np
+
+    ids = sorted(gold)
+    p = {i: pred.get(i, {}) for i in ids}
+    t = np.array([[a in gold[i] and a in p[i] for a in ASPECTS] for i in ids], dtype=int)
+    f = np.array([[a not in gold[i] and a in p[i] for a in ASPECTS] for i in ids], dtype=int)
+    n = np.array([[a in gold[i] and a not in p[i] for a in ASPECTS] for i in ids], dtype=int)
+    return t, f, n
+
+
+def detection_macro_f1(t, f, n) -> float:
+    """Detection macro-F1 over the 4 aspects from (tp, fp, fn) arrays (same value as evaluate())."""
+    import numpy as np
+
+    tp, fp, fn = t.sum(0), f.sum(0), n.sum(0)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        pr = np.where(tp + fp > 0, tp / (tp + fp), 0.0)
+        rc = np.where(tp + fn > 0, tp / (tp + fn), 0.0)
+        f1 = np.where(pr + rc > 0, 2 * pr * rc / (pr + rc), 0.0)
+    return float(f1.mean())
+
+
+def paired_bootstrap(a, b, rng, n_boot: int = 1000) -> dict:
+    """Paired bootstrap of detection macro-F1, b minus a: the same resampled reviews for both systems.
+    a, b = detection_counts(...) tuples. Returns the 95 % interval of the difference,
+    the share of resamples where b > a, and the 95 % interval of b alone."""
+    import numpy as np
+
+    n = a[0].shape[0]
+    diffs, bs = [], []
+    for _ in range(n_boot):
+        i = rng.integers(0, n, n)
+        fa, fb = detection_macro_f1(*(m[i] for m in a)), detection_macro_f1(*(m[i] for m in b))
+        diffs.append(fb - fa); bs.append(fb)
+    diffs, bs = np.array(diffs), np.array(bs)
+    return {"diff": detection_macro_f1(*b) - detection_macro_f1(*a),
+            "diff_lo": np.percentile(diffs, 2.5), "diff_hi": np.percentile(diffs, 97.5),
+            "p_b_better": float(np.mean(diffs > 0)),
+            "b_lo": np.percentile(bs, 2.5), "b_hi": np.percentile(bs, 97.5)}
+
+
 # ---------------------------------------------------------------- Command line
 if __name__ == "__main__":
     import argparse
