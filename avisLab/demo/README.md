@@ -1,5 +1,5 @@
 # Demo video
 
-The mandatory 2-minute backup video of the Gradio app (`app/app.py`) goes here as `demo.mp4`.
+`demo.mp4`: 1 min 40 backup recording of the Gradio app (`app/app.py`), to play if the live demo fails during the defense.
 
-Keep the file under 50 MB (e.g. 720p, H.264) so it can be committed without Git LFS.
+Compressed for Git (H.264, 1912×1016, 6 MB); the original screen recording is kept locally only.

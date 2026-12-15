@@ -16,7 +16,7 @@ Data: [`Abirate/french_book_reviews`](https://huggingface.co/datasets/Abirate/fr
 | Code + results | this repository (`src/`, `app/`, `notebooks/`, `results/`) |
 | Report (10 pages max, PDF) | submitted on the course platform |
 | Slides (12 max) | submitted on the course platform |
-| 2-minute demo video | `demo/` *(to be recorded)* |
+| 2-minute demo video | `demo/demo.mp4` |
 
 ## Repository structure
 
@@ -46,7 +46,7 @@ avisLab/
 │   └── app_colab.ipynb            # CamemBERT sentiment + LLM aspects for the app reviews, Colab GPU (Mission 4)
 ├── results/                       # scores.csv (one row per model), predictions, LLM outputs and scores
 ├── app/app.py                     # Mission 4: Gradio summary-sheet app
-└── demo/                          # 2-minute backup video of the app
+└── demo/demo.mp4                  # backup video of the app (1 min 40)
 ```
 
 ## Installation
