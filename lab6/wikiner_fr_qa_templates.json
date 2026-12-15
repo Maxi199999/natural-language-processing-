@@ -1,0 +1,2147 @@
+[
+  {
+    "id": "wikiner_fr_0_0",
+    "context": "The Shining ou Shining, l' enfant lumière est un roman de Stephen King publié pour la première fois en 1977.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Shining"
+      ],
+      "answer_start": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_0_1",
+    "context": "The Shining ou Shining, l' enfant lumière est un roman de Stephen King publié pour la première fois en 1977.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Shining"
+      ],
+      "answer_start": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_0_2",
+    "context": "The Shining ou Shining, l' enfant lumière est un roman de Stephen King publié pour la première fois en 1977.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Stephen King"
+      ],
+      "answer_start": [
+        58
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_1_0",
+    "context": "Son poste offre à Bach un certain confort pécuniaire, avec une dotation de 400 talers par an.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Bach"
+      ],
+      "answer_start": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_2_0",
+    "context": "Aujourd'hui, la contestation est plus concentrée sur les actions médiatisées de Greenpeace lors du transport des déchets avant ou après recyclage, ou autour de prélèvements indépendants faits à la sortie du tuyau de rejet en mer et d' études sur le risque sanitaire ( leucémies... ).",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Greenpeace"
+      ],
+      "answer_start": [
+        80
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_3_0",
+    "context": "L' Organisation internationale de la francophonie regroupant les anciens territoires de l' Empire colonial français comprend onze membres communs avec le Commonwealth et d' autres nations francophones seraient intéressées, à la fin des années 2000, par cette association.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Organisation internationale de la francophonie"
+      ],
+      "answer_start": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_3_1",
+    "context": "L' Organisation internationale de la francophonie regroupant les anciens territoires de l' Empire colonial français comprend onze membres communs avec le Commonwealth et d' autres nations francophones seraient intéressées, à la fin des années 2000, par cette association.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Empire colonial français"
+      ],
+      "answer_start": [
+        91
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_3_2",
+    "context": "L' Organisation internationale de la francophonie regroupant les anciens territoires de l' Empire colonial français comprend onze membres communs avec le Commonwealth et d' autres nations francophones seraient intéressées, à la fin des années 2000, par cette association.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Commonwealth"
+      ],
+      "answer_start": [
+        154
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_4_0",
+    "context": "Cependant en 1514, Henri quitta l' alliance, ce qui entraîna la paix avec Louis XII.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Henri"
+      ],
+      "answer_start": [
+        19
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_4_1",
+    "context": "Cependant en 1514, Henri quitta l' alliance, ce qui entraîna la paix avec Louis XII.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Louis XII"
+      ],
+      "answer_start": [
+        74
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_5_0",
+    "context": "Toutefois, la Communauté Urbaine de Strasbourg pense à une refonte du quartier du port du Rhin avec l' arrivée du Tram et une nouvelle passerelle sur le fleuve à l' horizon 2014 ce qui rapprochera encore plus Kehl de Strasbourg.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Communauté Urbaine de Strasbourg"
+      ],
+      "answer_start": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_5_1",
+    "context": "Toutefois, la Communauté Urbaine de Strasbourg pense à une refonte du quartier du port du Rhin avec l' arrivée du Tram et une nouvelle passerelle sur le fleuve à l' horizon 2014 ce qui rapprochera encore plus Kehl de Strasbourg.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Rhin"
+      ],
+      "answer_start": [
+        90
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_5_2",
+    "context": "Toutefois, la Communauté Urbaine de Strasbourg pense à une refonte du quartier du port du Rhin avec l' arrivée du Tram et une nouvelle passerelle sur le fleuve à l' horizon 2014 ce qui rapprochera encore plus Kehl de Strasbourg.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Tram"
+      ],
+      "answer_start": [
+        114
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_5_3",
+    "context": "Toutefois, la Communauté Urbaine de Strasbourg pense à une refonte du quartier du port du Rhin avec l' arrivée du Tram et une nouvelle passerelle sur le fleuve à l' horizon 2014 ce qui rapprochera encore plus Kehl de Strasbourg.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Kehl"
+      ],
+      "answer_start": [
+        209
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_5_4",
+    "context": "Toutefois, la Communauté Urbaine de Strasbourg pense à une refonte du quartier du port du Rhin avec l' arrivée du Tram et une nouvelle passerelle sur le fleuve à l' horizon 2014 ce qui rapprochera encore plus Kehl de Strasbourg.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Strasbourg"
+      ],
+      "answer_start": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_6_0",
+    "context": "Les ambitions antagonistes des deux puissances impériales sont l' une des causes de la Première Guerre mondiale.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Première Guerre mondiale"
+      ],
+      "answer_start": [
+        87
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_7_0",
+    "context": "Cependant, la guerre des Six Jours culmina avec la fermeture du canal de Suez entre 1967 et 1975.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "guerre des Six Jours"
+      ],
+      "answer_start": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_7_1",
+    "context": "Cependant, la guerre des Six Jours culmina avec la fermeture du canal de Suez entre 1967 et 1975.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "canal de Suez"
+      ],
+      "answer_start": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_8_0",
+    "context": "Le film, dont le scénario sans faille est signé Lehman, est d' une constante drôlerie, et donne l' impression d' être l' œuvre d' un jeune débutant, bourré de talent.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Lehman"
+      ],
+      "answer_start": [
+        48
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_9_0",
+    "context": "En cela, Édouard III excellait.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Édouard III"
+      ],
+      "answer_start": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_10_0",
+    "context": "En février 1766, le vieux roi Stanislas mourait presque nonagénaire à Lunéville.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Stanislas"
+      ],
+      "answer_start": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_10_1",
+    "context": "En février 1766, le vieux roi Stanislas mourait presque nonagénaire à Lunéville.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Lunéville"
+      ],
+      "answer_start": [
+        70
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_11_0",
+    "context": "Les seuls critères qui peuvent aider à dégrossir cette question se trouvent dans les préparatifs militaires mis en place par les dirigeants des deux Corées [ … ] ainsi que dans les formes du soutien des deux super-puissances auprès de ces mêmes dirigeants. \"",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Corées"
+      ],
+      "answer_start": [
+        149
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_12_0",
+    "context": "L' ODP est entièrement gratuit.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "ODP"
+      ],
+      "answer_start": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_13_0",
+    "context": "En partant du cogito, Descartes fait de la conscience de soi un fait primitif.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Descartes"
+      ],
+      "answer_start": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_14_0",
+    "context": "Les anneaux des accélérateurs s' étendent sous les communes françaises de Saint-Genis-Pouilly et Ferney-Voltaire ( département de l' Ain ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Saint-Genis-Pouilly"
+      ],
+      "answer_start": [
+        74
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_14_1",
+    "context": "Les anneaux des accélérateurs s' étendent sous les communes françaises de Saint-Genis-Pouilly et Ferney-Voltaire ( département de l' Ain ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Ferney-Voltaire"
+      ],
+      "answer_start": [
+        97
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_14_2",
+    "context": "Les anneaux des accélérateurs s' étendent sous les communes françaises de Saint-Genis-Pouilly et Ferney-Voltaire ( département de l' Ain ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "département de l' Ain"
+      ],
+      "answer_start": [
+        115
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_15_0",
+    "context": "La plus ancienne et la plus grande université albertaine est l' Université de l' Alberta, située à Edmonton.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Université de l' Alberta"
+      ],
+      "answer_start": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_15_1",
+    "context": "La plus ancienne et la plus grande université albertaine est l' Université de l' Alberta, située à Edmonton.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Edmonton"
+      ],
+      "answer_start": [
+        99
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_16_0",
+    "context": "Mais ce qui l' attend d' abord à Pétersbourg, c' est un modeste emploi dans un ministère.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Pétersbourg"
+      ],
+      "answer_start": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_17_0",
+    "context": "Les fouilles du castrum d' Andonne ont permis de mieux connaitre la vie dans un château vers l' an mille.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "castrum d' Andonne"
+      ],
+      "answer_start": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_18_0",
+    "context": "La capture des trois frégates britanniques poussa les Britanniques à réagir ; le nombre de navires affectés à la côte américaine augmenta, et le blocus fut resserré.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Britanniques"
+      ],
+      "answer_start": [
+        54
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_19_0",
+    "context": "Puis il se rend chez André, celui-ci le reçoit froidement, puis se laisse à exprimer ses pensées sur la guerre.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "André"
+      ],
+      "answer_start": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_20_0",
+    "context": "Celle-ci sympathisait à l' époque avec Madame Guyon, femme mystique et pieuse, et avec son quiétisme.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Madame Guyon"
+      ],
+      "answer_start": [
+        39
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_21_0",
+    "context": "Blois est classée Ville d' art et d' histoire.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Blois"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_21_1",
+    "context": "Blois est classée Ville d' art et d' histoire.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Ville d' art et d' histoire"
+      ],
+      "answer_start": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_22_0",
+    "context": "Il est hospitalisé dans l' hôpital d' instruction des armées Percy à Clamart près de Paris.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "hôpital d' instruction des armées Percy"
+      ],
+      "answer_start": [
+        27
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_22_1",
+    "context": "Il est hospitalisé dans l' hôpital d' instruction des armées Percy à Clamart près de Paris.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Clamart"
+      ],
+      "answer_start": [
+        69
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_22_2",
+    "context": "Il est hospitalisé dans l' hôpital d' instruction des armées Percy à Clamart près de Paris.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Paris"
+      ],
+      "answer_start": [
+        85
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_23_0",
+    "context": "Talleyrand y séjourne régulièrement, en particulier avant et après ses cures thermales à Bourbon-l'Archambault.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Talleyrand"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_23_1",
+    "context": "Talleyrand y séjourne régulièrement, en particulier avant et après ses cures thermales à Bourbon-l'Archambault.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Bourbon-l'Archambault"
+      ],
+      "answer_start": [
+        89
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_24_0",
+    "context": "Sur le papyrus Westcar ( 5,2 ), on trouve",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "papyrus Westcar"
+      ],
+      "answer_start": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_25_0",
+    "context": "Enfin, la chambre de commerce et d' industrie de l' Essonne a développé un site dédié à la recherche dans le département, centralisant les laboratoires et les organismes et la promotion du transfert de compétences.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "chambre de commerce et d' industrie de l' Essonne"
+      ],
+      "answer_start": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_26_0",
+    "context": "Après la Seconde Guerre mondiale on envisagea de construire un hôpital moderne.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Seconde Guerre mondiale"
+      ],
+      "answer_start": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_27_0",
+    "context": "La principale est celle avec Arès, d' où naissent Harmonie, Déimos, Phobos et Éros.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Arès"
+      ],
+      "answer_start": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_27_1",
+    "context": "La principale est celle avec Arès, d' où naissent Harmonie, Déimos, Phobos et Éros.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Harmonie"
+      ],
+      "answer_start": [
+        50
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_27_2",
+    "context": "La principale est celle avec Arès, d' où naissent Harmonie, Déimos, Phobos et Éros.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Déimos"
+      ],
+      "answer_start": [
+        60
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_27_3",
+    "context": "La principale est celle avec Arès, d' où naissent Harmonie, Déimos, Phobos et Éros.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Phobos"
+      ],
+      "answer_start": [
+        68
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_27_4",
+    "context": "La principale est celle avec Arès, d' où naissent Harmonie, Déimos, Phobos et Éros.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Éros"
+      ],
+      "answer_start": [
+        78
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_28_0",
+    "context": "Il le rencontre à Vienne en 1924.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Vienne"
+      ],
+      "answer_start": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_29_0",
+    "context": "Dans certains cas, des locuteurs du bengalî standard au Bengale-Occidental utiliseront un mot différent que ceux parlant bengalî standard au Bangladesh, même si chacun de ces mots est natif du bengalî.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Bengale-Occidental"
+      ],
+      "answer_start": [
+        56
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_29_1",
+    "context": "Dans certains cas, des locuteurs du bengalî standard au Bengale-Occidental utiliseront un mot différent que ceux parlant bengalî standard au Bangladesh, même si chacun de ces mots est natif du bengalî.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Bangladesh"
+      ],
+      "answer_start": [
+        141
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_30_0",
+    "context": "Les couleurs d' Arbois sont en effet le jaune ( or ) et le noir ( sable ), dans lesquels on peut voir une allusion au vin jaune et à la forêt.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Arbois"
+      ],
+      "answer_start": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_31_0",
+    "context": "Quand l' indice, et donc l' écart, augmentait, la pression était élevée à l' est du Pacifique, et les alizés étaient plus forts.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Pacifique"
+      ],
+      "answer_start": [
+        84
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_32_0",
+    "context": "La cité de Denver et son comté sont officiellement découpés en 79 quartiers.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Denver"
+      ],
+      "answer_start": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_33_0",
+    "context": "Ainsi des écrivains et auteurs français, dans leur texte appelant à la désobéissance civile en 1997 contre un projet de loi de Jean-Louis Debré, qui obligeait notamment toute personne hébergeant un étranger en visite privée en France à déclarer à la mairie son départ, faisaient référence aux libertés publiques et au respect de la personne humaine.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Jean-Louis Debré"
+      ],
+      "answer_start": [
+        127
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_33_1",
+    "context": "Ainsi des écrivains et auteurs français, dans leur texte appelant à la désobéissance civile en 1997 contre un projet de loi de Jean-Louis Debré, qui obligeait notamment toute personne hébergeant un étranger en visite privée en France à déclarer à la mairie son départ, faisaient référence aux libertés publiques et au respect de la personne humaine.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "France"
+      ],
+      "answer_start": [
+        227
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_34_0",
+    "context": "Ce dernier est cité avec la scène de la barre chocolatée télévisuelle : le film dans lequel la barre est projetée est 2001 : L' Odyssée de l' espace.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "2001 : L' Odyssée de l' espace"
+      ],
+      "answer_start": [
+        118
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_35_0",
+    "context": "La même année, il commence à écrire pour France Gall avant de l' épouser le 22 juin 1976 et sera le producteur de tous ses albums dès 1975.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "France Gall"
+      ],
+      "answer_start": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_36_0",
+    "context": "Selon un document de la NASA, Laïka fut placée dans le satellite le 31 octobre 1957, trois jours avant le début de la mission.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "NASA"
+      ],
+      "answer_start": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_36_1",
+    "context": "Selon un document de la NASA, Laïka fut placée dans le satellite le 31 octobre 1957, trois jours avant le début de la mission.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Laïka"
+      ],
+      "answer_start": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_37_0",
+    "context": "Le scribe du roi, Amenhotep fils de Hapou, favori, directeur de tous les travaux du roi ( architecte royal ) est un \" Premier ministre \" de fait.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Amenhotep fils de Hapou"
+      ],
+      "answer_start": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_38_0",
+    "context": "Harold Martin se maintient et est réélu, il est suspendu du RPCR malgré les oppositions d' autres maires de brousse ou de l' agglomération ( Philippe Gomès à La Foa, Réginald Bernut au Mont-Dore ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Harold Martin"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_38_1",
+    "context": "Harold Martin se maintient et est réélu, il est suspendu du RPCR malgré les oppositions d' autres maires de brousse ou de l' agglomération ( Philippe Gomès à La Foa, Réginald Bernut au Mont-Dore ).",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "RPCR"
+      ],
+      "answer_start": [
+        60
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_38_2",
+    "context": "Harold Martin se maintient et est réélu, il est suspendu du RPCR malgré les oppositions d' autres maires de brousse ou de l' agglomération ( Philippe Gomès à La Foa, Réginald Bernut au Mont-Dore ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Philippe Gomès"
+      ],
+      "answer_start": [
+        141
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_38_3",
+    "context": "Harold Martin se maintient et est réélu, il est suspendu du RPCR malgré les oppositions d' autres maires de brousse ou de l' agglomération ( Philippe Gomès à La Foa, Réginald Bernut au Mont-Dore ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "La Foa"
+      ],
+      "answer_start": [
+        158
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_38_4",
+    "context": "Harold Martin se maintient et est réélu, il est suspendu du RPCR malgré les oppositions d' autres maires de brousse ou de l' agglomération ( Philippe Gomès à La Foa, Réginald Bernut au Mont-Dore ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Réginald Bernut"
+      ],
+      "answer_start": [
+        166
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_38_5",
+    "context": "Harold Martin se maintient et est réélu, il est suspendu du RPCR malgré les oppositions d' autres maires de brousse ou de l' agglomération ( Philippe Gomès à La Foa, Réginald Bernut au Mont-Dore ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Mont-Dore"
+      ],
+      "answer_start": [
+        185
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_39_0",
+    "context": "Il est d' abord enseignant dans un établissement privé d' Alès, et apiculteur.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Alès"
+      ],
+      "answer_start": [
+        58
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_40_0",
+    "context": "Cet exemple permet d' illustrer le mécanisme des exceptions en Java.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Java"
+      ],
+      "answer_start": [
+        63
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_41_0",
+    "context": "Amphitryon convoque alors le devin Tirésias, qui prophétise les hauts faits du héros et son apothéose.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Tirésias"
+      ],
+      "answer_start": [
+        35
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_42_0",
+    "context": "Gaudí resta alors enfermé dans sa maison du Parc Güell, mais en raison de l' ambiance anticléricale et des attentats contre les églises et couvents, il craignit pour l' intégrité de la Sagrada Família -- qui heureusement, ne subit aucun dommage.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Gaudí"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_42_1",
+    "context": "Gaudí resta alors enfermé dans sa maison du Parc Güell, mais en raison de l' ambiance anticléricale et des attentats contre les églises et couvents, il craignit pour l' intégrité de la Sagrada Família -- qui heureusement, ne subit aucun dommage.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Parc Güell"
+      ],
+      "answer_start": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_42_2",
+    "context": "Gaudí resta alors enfermé dans sa maison du Parc Güell, mais en raison de l' ambiance anticléricale et des attentats contre les églises et couvents, il craignit pour l' intégrité de la Sagrada Família -- qui heureusement, ne subit aucun dommage.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Sagrada Família"
+      ],
+      "answer_start": [
+        185
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_43_0",
+    "context": "Le problème de la démarcation ( identifié comme étant le problème de Kant par Karl Popper ) s' articule à celui de la justification des théories soit selon une méthode inductive, soit une méthode hypothético-déductive ( sur ce point, un philosophe comme Popper pense que les théories scientifiques ne peuvent être justifiées, même sur la base d' un très grand nombre d' observations empiriques, mais seulement évaluées à partir de tests dont la logique consiste à tenter de mettre à l' épreuve les connaissances scientifiques ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Kant"
+      ],
+      "answer_start": [
+        69
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_43_1",
+    "context": "Le problème de la démarcation ( identifié comme étant le problème de Kant par Karl Popper ) s' articule à celui de la justification des théories soit selon une méthode inductive, soit une méthode hypothético-déductive ( sur ce point, un philosophe comme Popper pense que les théories scientifiques ne peuvent être justifiées, même sur la base d' un très grand nombre d' observations empiriques, mais seulement évaluées à partir de tests dont la logique consiste à tenter de mettre à l' épreuve les connaissances scientifiques ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Karl Popper"
+      ],
+      "answer_start": [
+        78
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_43_2",
+    "context": "Le problème de la démarcation ( identifié comme étant le problème de Kant par Karl Popper ) s' articule à celui de la justification des théories soit selon une méthode inductive, soit une méthode hypothético-déductive ( sur ce point, un philosophe comme Popper pense que les théories scientifiques ne peuvent être justifiées, même sur la base d' un très grand nombre d' observations empiriques, mais seulement évaluées à partir de tests dont la logique consiste à tenter de mettre à l' épreuve les connaissances scientifiques ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Popper"
+      ],
+      "answer_start": [
+        83
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_44_0",
+    "context": "Avec le départ des communautés étrangères d' Égypte, le français ne disparut pas pour autant.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Égypte"
+      ],
+      "answer_start": [
+        45
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_45_0",
+    "context": "Einstein a aussi inventé des appareils et déposé de nombreux brevets en collaboration avec des amis :",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Einstein"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_46_0",
+    "context": "Le 18 mars 1921, l' Armée rouge réprime dans le sang la révolte de Kronstadt, dont les marins avaient exigé le retour au \" pouvoir des soviets \" et la fin du monopole bolchevique.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Armée rouge"
+      ],
+      "answer_start": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_46_1",
+    "context": "Le 18 mars 1921, l' Armée rouge réprime dans le sang la révolte de Kronstadt, dont les marins avaient exigé le retour au \" pouvoir des soviets \" et la fin du monopole bolchevique.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "révolte de Kronstadt"
+      ],
+      "answer_start": [
+        56
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_47_0",
+    "context": "Bedernau ( de ) ( Allemagne )",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Allemagne"
+      ],
+      "answer_start": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_48_0",
+    "context": "Pour François Furet, il est \" pendant presque huit ans [... ] le second rôle du régime \".",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "François Furet"
+      ],
+      "answer_start": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_49_0",
+    "context": "Martin Luther commence à parler d' un besoin de changements fondamentaux dans la vie politique et économique de la nation.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Martin Luther"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_50_0",
+    "context": "Francis Hillmeyer est un homme politique français né le 9 septembre 1946 à Mulhouse.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Francis Hillmeyer"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_50_1",
+    "context": "Francis Hillmeyer est un homme politique français né le 9 septembre 1946 à Mulhouse.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Mulhouse"
+      ],
+      "answer_start": [
+        75
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_51_0",
+    "context": "Ancienne cité minière, on y trouve les deux plus hauts terrils houillers d' Europe ( 184 et 182 m ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Europe"
+      ],
+      "answer_start": [
+        76
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_52_0",
+    "context": "Des tests génétiques sur les squelettes de Taforalt ont confirmé l' origine ouest- eurasienne de ce type anthropologique.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Taforalt"
+      ],
+      "answer_start": [
+        43
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_53_0",
+    "context": "En novembre 1951 Spassky participa au quart de finale du championnat d' URSS à Rīga et obtint 8,5 points sur 15, termina 7 e -8 e et fut éliminé ; puis, l' année suivante, il termina deuxième du championnat de Leningrad ( 9,5 / 13 ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Spassky"
+      ],
+      "answer_start": [
+        17
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_53_1",
+    "context": "En novembre 1951 Spassky participa au quart de finale du championnat d' URSS à Rīga et obtint 8,5 points sur 15, termina 7 e -8 e et fut éliminé ; puis, l' année suivante, il termina deuxième du championnat de Leningrad ( 9,5 / 13 ).",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "championnat d' URSS"
+      ],
+      "answer_start": [
+        57
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_53_2",
+    "context": "En novembre 1951 Spassky participa au quart de finale du championnat d' URSS à Rīga et obtint 8,5 points sur 15, termina 7 e -8 e et fut éliminé ; puis, l' année suivante, il termina deuxième du championnat de Leningrad ( 9,5 / 13 ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Rīga"
+      ],
+      "answer_start": [
+        79
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_53_3",
+    "context": "En novembre 1951 Spassky participa au quart de finale du championnat d' URSS à Rīga et obtint 8,5 points sur 15, termina 7 e -8 e et fut éliminé ; puis, l' année suivante, il termina deuxième du championnat de Leningrad ( 9,5 / 13 ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Leningrad"
+      ],
+      "answer_start": [
+        210
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_54_0",
+    "context": "Cette même année, le holding Peugeot SA regroupe en une seule entité l' ensemble des activités Peugeot.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Peugeot"
+      ],
+      "answer_start": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_54_1",
+    "context": "Cette même année, le holding Peugeot SA regroupe en une seule entité l' ensemble des activités Peugeot.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Peugeot"
+      ],
+      "answer_start": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_55_0",
+    "context": "Louis XVI perd alors tous ses titres, les autorités révolutionnaires le désignent sous le nom de Louis Capet ( en références à Hugues Capet, dont le surnom est considéré, de manière erronée, comme un nom de famille ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Louis XVI"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_55_1",
+    "context": "Louis XVI perd alors tous ses titres, les autorités révolutionnaires le désignent sous le nom de Louis Capet ( en références à Hugues Capet, dont le surnom est considéré, de manière erronée, comme un nom de famille ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Louis Capet"
+      ],
+      "answer_start": [
+        97
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_55_2",
+    "context": "Louis XVI perd alors tous ses titres, les autorités révolutionnaires le désignent sous le nom de Louis Capet ( en références à Hugues Capet, dont le surnom est considéré, de manière erronée, comme un nom de famille ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Hugues Capet"
+      ],
+      "answer_start": [
+        127
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_56_0",
+    "context": "Plouzané est une commune littorale qui s' étend sur 3314 hectares ( 33,14 km 2 ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Plouzané"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_57_0",
+    "context": "Duke Nukem 3D est également le premier jeu vidéo à prendre en compte la réflexion des miroirs.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Duke Nukem 3D"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_58_0",
+    "context": "Vers la même époque, le Roman de Renart est un ensemble de poèmes qui relatent les aventures d' animaux doués de raison.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Roman de Renart"
+      ],
+      "answer_start": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_59_0",
+    "context": "Il était livré avec des disquettes comportant deux versions du système d' exploitation CP/M ( CP/M 2.2 et CP/M 3+ ) et de nombreux utilitaires.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "CP/M"
+      ],
+      "answer_start": [
+        87
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_59_1",
+    "context": "Il était livré avec des disquettes comportant deux versions du système d' exploitation CP/M ( CP/M 2.2 et CP/M 3+ ) et de nombreux utilitaires.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "CP/M"
+      ],
+      "answer_start": [
+        87
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_59_2",
+    "context": "Il était livré avec des disquettes comportant deux versions du système d' exploitation CP/M ( CP/M 2.2 et CP/M 3+ ) et de nombreux utilitaires.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "CP/M"
+      ],
+      "answer_start": [
+        87
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_60_0",
+    "context": "Le tour de force de Torricelli est de comparer les aires des trapèzes curvilignes et.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Torricelli"
+      ],
+      "answer_start": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_61_0",
+    "context": "Actuellement en travaux de rénovation, il accueillera prochainement un musée à Denis Diderot.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Denis Diderot"
+      ],
+      "answer_start": [
+        79
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_62_0",
+    "context": "C' est ainsi que s' explique, semble-t-il, l' absence de tout parler intermédiaire entre langue d' oïl et langue d' oc en Saintonge.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Saintonge"
+      ],
+      "answer_start": [
+        122
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_63_0",
+    "context": "C' est cet organe qui fait la particularité de la Corse.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "la Corse"
+      ],
+      "answer_start": [
+        47
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_64_0",
+    "context": "Le Salvador est un des pays les plus dangereux au monde, avec plus de 16 000 homicides depuis juin 2004.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Salvador"
+      ],
+      "answer_start": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_65_0",
+    "context": "Le principal opposant, Sam Rainsy, s' est réfugié à Paris en 2005.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Sam Rainsy"
+      ],
+      "answer_start": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_65_1",
+    "context": "Le principal opposant, Sam Rainsy, s' est réfugié à Paris en 2005.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Paris"
+      ],
+      "answer_start": [
+        52
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_66_0",
+    "context": "Le premier, Bug-Jargal a été écrit à seize ans ; le dernier, Quatrevingt-treize, à soixante-douze.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Bug-Jargal"
+      ],
+      "answer_start": [
+        12
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_66_1",
+    "context": "Le premier, Bug-Jargal a été écrit à seize ans ; le dernier, Quatrevingt-treize, à soixante-douze.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Quatrevingt-treize"
+      ],
+      "answer_start": [
+        61
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_67_0",
+    "context": "C' est le monde qui est le semblable, le frère de Marina Vlady : elle éprouve un sentiment étrange de communion avec le monde, d' identification avec lui.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Marina Vlady"
+      ],
+      "answer_start": [
+        50
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_68_0",
+    "context": "Frantz Reichel s' impose lors de ces épreuves combinées.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Frantz Reichel"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_69_0",
+    "context": "La forme de ce livre est elle aussi nouvelle, constituée d' une juxtaposition de \" notes \" ou de \" fragments \", extraits de cahiers sur lesquels, depuis 1954, Julien Gracq jette notes ou textes plus élaborés.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Julien Gracq"
+      ],
+      "answer_start": [
+        159
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_70_0",
+    "context": "Les premiers Romains s' expriment démocratiquement au travers d' une comitia ( \" assemblée \" ou \" comice \" ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Romains"
+      ],
+      "answer_start": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_71_0",
+    "context": "Les stations haut de gamme de SGI fonctionnant sous Irix sont connues pour leur design d' avant-garde et pour leurs couleurs.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "SGI"
+      ],
+      "answer_start": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_71_1",
+    "context": "Les stations haut de gamme de SGI fonctionnant sous Irix sont connues pour leur design d' avant-garde et pour leurs couleurs.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Irix"
+      ],
+      "answer_start": [
+        52
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_72_0",
+    "context": "Contrairement à Paris et Lyon qui possèdent des \" mairies d' arrondissement \" dans chaque arrondissement, Marseille est découpée en 8 \" secteurs \" comprenant 2 arrondissements chacun depuis 1987.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Paris"
+      ],
+      "answer_start": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_72_1",
+    "context": "Contrairement à Paris et Lyon qui possèdent des \" mairies d' arrondissement \" dans chaque arrondissement, Marseille est découpée en 8 \" secteurs \" comprenant 2 arrondissements chacun depuis 1987.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Lyon"
+      ],
+      "answer_start": [
+        25
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_72_2",
+    "context": "Contrairement à Paris et Lyon qui possèdent des \" mairies d' arrondissement \" dans chaque arrondissement, Marseille est découpée en 8 \" secteurs \" comprenant 2 arrondissements chacun depuis 1987.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Marseille"
+      ],
+      "answer_start": [
+        106
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_73_0",
+    "context": "C' est en visitant son domaine huit jours plus tard, qu' il reconnait \" l' affreux château, celui de la peur de ma mère \" ( Le Château de ma mère ).",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Le Château de ma mère"
+      ],
+      "answer_start": [
+        124
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_74_0",
+    "context": "Les armes de la Commune de Milan sont constituées d' un blason blanc ou argent, superposé d' une croix rouge ; le blason est surmonté d' une couronne noire ou or.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Commune"
+      ],
+      "answer_start": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_74_1",
+    "context": "Les armes de la Commune de Milan sont constituées d' un blason blanc ou argent, superposé d' une croix rouge ; le blason est surmonté d' une couronne noire ou or.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Milan"
+      ],
+      "answer_start": [
+        27
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_75_0",
+    "context": "Cette règle est principalement observée en Irlande et il est relativement courant que les touristes de passage commencent à boire leur pinte alors que leur verre n' est pas encore complètement rempli, provoquant ainsi l' hilarité des habitués.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Irlande"
+      ],
+      "answer_start": [
+        43
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_76_0",
+    "context": "Sous Charlemagne, l' extension des limites de l' empire fit passer ce territoire dans la Neustrie.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Charlemagne"
+      ],
+      "answer_start": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_76_1",
+    "context": "Sous Charlemagne, l' extension des limites de l' empire fit passer ce territoire dans la Neustrie.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Neustrie"
+      ],
+      "answer_start": [
+        89
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_77_0",
+    "context": "Selon ce que King a relaté dans ses mémoires, il a alors cherché de l' aide, a arrêté toute forme de drogue dans la fin des années 1980 et est resté sobre depuis.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "King"
+      ],
+      "answer_start": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_78_0",
+    "context": "En 1992, l' arrivée d' une nouvelle voiture chez Lotus lui offre l' occasion de se mettre plus souvent en évidence.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Lotus"
+      ],
+      "answer_start": [
+        49
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_79_0",
+    "context": "Il existe de fortes disparités de densités de population entre des cantons situés sur le plateau et d' autres situés dans les Alpes.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Alpes"
+      ],
+      "answer_start": [
+        126
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_80_0",
+    "context": "Depuis janvier 2007, Francis Falala se présente sans étiquette : c' est ainsi qu' il a été réélu en mars 2008 conseiller général.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Francis Falala"
+      ],
+      "answer_start": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_81_0",
+    "context": "Sur la même architecture de base se sont greffées au fil du temps diverses extensions, comme des processeurs graphiques additionnels ( avec celui de la première PlayStation par exemple ), des modems ou des disques durs.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "PlayStation"
+      ],
+      "answer_start": [
+        161
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_82_0",
+    "context": "Le climat y est de type montagnard en raison de la présence de la chaîne de l' Épine et du massif des Bauges.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "chaîne de l' Épine"
+      ],
+      "answer_start": [
+        66
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_82_1",
+    "context": "Le climat y est de type montagnard en raison de la présence de la chaîne de l' Épine et du massif des Bauges.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "massif des Bauges"
+      ],
+      "answer_start": [
+        91
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_83_0",
+    "context": "Dans l' aire métropolitaine de Porto les plus grandes municipalités sont Vila Nova de Gaia, Maia, Matosinhos et Gondomar.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Porto"
+      ],
+      "answer_start": [
+        31
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_83_1",
+    "context": "Dans l' aire métropolitaine de Porto les plus grandes municipalités sont Vila Nova de Gaia, Maia, Matosinhos et Gondomar.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Vila Nova de Gaia"
+      ],
+      "answer_start": [
+        73
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_83_2",
+    "context": "Dans l' aire métropolitaine de Porto les plus grandes municipalités sont Vila Nova de Gaia, Maia, Matosinhos et Gondomar.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Maia"
+      ],
+      "answer_start": [
+        92
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_83_3",
+    "context": "Dans l' aire métropolitaine de Porto les plus grandes municipalités sont Vila Nova de Gaia, Maia, Matosinhos et Gondomar.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Matosinhos"
+      ],
+      "answer_start": [
+        98
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_83_4",
+    "context": "Dans l' aire métropolitaine de Porto les plus grandes municipalités sont Vila Nova de Gaia, Maia, Matosinhos et Gondomar.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Gondomar"
+      ],
+      "answer_start": [
+        112
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_84_0",
+    "context": "En 1941, il quitta la Mandchourie, devenue une république fantoche du nom de Manchukuo, et reçut un entraînement militaire en Union soviétique.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Mandchourie"
+      ],
+      "answer_start": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_84_1",
+    "context": "En 1941, il quitta la Mandchourie, devenue une république fantoche du nom de Manchukuo, et reçut un entraînement militaire en Union soviétique.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Manchukuo"
+      ],
+      "answer_start": [
+        77
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_84_2",
+    "context": "En 1941, il quitta la Mandchourie, devenue une république fantoche du nom de Manchukuo, et reçut un entraînement militaire en Union soviétique.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Union soviétique"
+      ],
+      "answer_start": [
+        126
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_85_0",
+    "context": "Les résultats obtenus avec le radiotélescope d' Arecibo montrent que ces réflexions radar sont concentrées dans des taches circulaires de la taille d' un cratère.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "radiotélescope d' Arecibo"
+      ],
+      "answer_start": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_86_0",
+    "context": "Marie-Nicolas Bouillet et Alexis Chassang ( dir.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Marie-Nicolas Bouillet"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_86_1",
+    "context": "Marie-Nicolas Bouillet et Alexis Chassang ( dir.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Alexis Chassang"
+      ],
+      "answer_start": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_87_0",
+    "context": "Cette prise de position a eu des conséquences internes pour la CFDT qui a perdu au moins 10 % de ses adhérents en 3 ans.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "CFDT"
+      ],
+      "answer_start": [
+        63
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_88_0",
+    "context": "Taïwan se trouve dans une entrée séparée non listée sous la lettre \" T \", mais à la fin de la liste.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Taïwan"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_89_0",
+    "context": "Cette commune est parfois appelée Annay-sous-Lens.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Annay-sous-Lens"
+      ],
+      "answer_start": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_90_0",
+    "context": "Les paroissiens de Bannalec étaient soumis à la corvée au grand chemin.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Bannalec"
+      ],
+      "answer_start": [
+        19
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_91_0",
+    "context": "Lorsque les troupes de Francisco Pizarro arrivèrent en 1531, l' empire inca était déchiré par une guerre civile.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Francisco Pizarro"
+      ],
+      "answer_start": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_92_0",
+    "context": "La première mention de Douai date de 930.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Douai"
+      ],
+      "answer_start": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_93_0",
+    "context": "Ce dernier phénomène provenant en partie de la proximité de la communauté francophone et alémanique en Suisse et fonctionne dans les deux sens.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Suisse"
+      ],
+      "answer_start": [
+        103
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_94_0",
+    "context": "Les utilisateurs devraient utiliser les versions les plus récentes des navigateurs Web dans lesquels ces vulnérabilités sont pratiquement éliminées.",
+    "question": "Quelle entité ou œuvre est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "navigateurs Web"
+      ],
+      "answer_start": [
+        71
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_95_0",
+    "context": "Du nord vers le sud, les plis méridionaux du Jura laissent place aux Alpes du nord.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Jura"
+      ],
+      "answer_start": [
+        45
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_95_1",
+    "context": "Du nord vers le sud, les plis méridionaux du Jura laissent place aux Alpes du nord.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Alpes"
+      ],
+      "answer_start": [
+        69
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_96_0",
+    "context": "Le tournage débute le 26 janvier 1963, aux studios de Shepperton à Londres, pour s' achever quatre mois plus tard.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "studios de Shepperton"
+      ],
+      "answer_start": [
+        43
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_96_1",
+    "context": "Le tournage débute le 26 janvier 1963, aux studios de Shepperton à Londres, pour s' achever quatre mois plus tard.",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Londres"
+      ],
+      "answer_start": [
+        67
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_97_0",
+    "context": "Bien que des émeutes aient lieu après l' assassinat, les négociateurs parviennent à un accord pour fixer les premières élections nationales non-raciales du pays à la date du 27 avril 1994, correspondant à l' expiration normale du mandat présidentiel de De Klerk, soit à peine plus d' un an après le meurtre de Chris Hani.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "De Klerk"
+      ],
+      "answer_start": [
+        253
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_97_1",
+    "context": "Bien que des émeutes aient lieu après l' assassinat, les négociateurs parviennent à un accord pour fixer les premières élections nationales non-raciales du pays à la date du 27 avril 1994, correspondant à l' expiration normale du mandat présidentiel de De Klerk, soit à peine plus d' un an après le meurtre de Chris Hani.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Chris Hani"
+      ],
+      "answer_start": [
+        310
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_98_0",
+    "context": "Pierre Emmanuel fut élu à l' Académie française, le 25 avril 1968, au fauteuil 4, succédant au maréchal Juin.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Pierre Emmanuel"
+      ],
+      "answer_start": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_98_1",
+    "context": "Pierre Emmanuel fut élu à l' Académie française, le 25 avril 1968, au fauteuil 4, succédant au maréchal Juin.",
+    "question": "Quelle organisation est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Académie française"
+      ],
+      "answer_start": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_98_2",
+    "context": "Pierre Emmanuel fut élu à l' Académie française, le 25 avril 1968, au fauteuil 4, succédant au maréchal Juin.",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "maréchal Juin"
+      ],
+      "answer_start": [
+        95
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_99_0",
+    "context": "À l' époque d' Hésiode, on croyait à son influence sur l' agriculture ( un peu comme la Lune de nos jours ).",
+    "question": "Quelle personne est mentionnée dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Hésiode"
+      ],
+      "answer_start": [
+        15
+      ]
+    }
+  },
+  {
+    "id": "wikiner_fr_99_1",
+    "context": "À l' époque d' Hésiode, on croyait à son influence sur l' agriculture ( un peu comme la Lune de nos jours ).",
+    "question": "Quel lieu est mentionné dans cette phrase ?",
+    "answers": {
+      "text": [
+        "Lune"
+      ],
+      "answer_start": [
+        88
+      ]
+    }
+  }
+]
