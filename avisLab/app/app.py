@@ -42,7 +42,12 @@ MIN_WORDS_EXCERPT = 12
 
 # ---------------------------------------------------------------- data
 def load_data():
-    reviews = pd.read_csv(ROOT / "data" / "app_reviews.csv")
+    reviews_file = ROOT / "data" / "app_reviews.csv"
+    if not reviews_file.exists():  # first run: build it (downloads the dataset, ~1 min on CPU)
+        print("data/app_reviews.csv not found, building it with src/app_data.py ...")
+        import app_data
+        app_data.main()
+    reviews = pd.read_csv(reviews_file)
     sent_file = ROOT / "results" / "app_sentiment_camembert.csv"
     if sent_file.exists():
         reviews = reviews.merge(pd.read_csv(sent_file), on="idx", how="left")

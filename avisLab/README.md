@@ -13,10 +13,11 @@ Data: [`Abirate/french_book_reviews`](https://huggingface.co/datasets/Abirate/fr
 
 | Deliverable | Where |
 |---|---|
-| Code + results | this repository (`src/`, `app/`, `notebooks/`, `results/`) |
-| Report (10 pages max, PDF) | submitted on the course platform |
-| Slides (12 max) | submitted on the course platform |
-| 2-minute demo video | `demo/demo.mp4` |
+| Code + results | this repository and the **main notebook** is `notebooks/projectnotebook.ipynb` also other files located in ( `src/`, `app/`, `notebooks/`, `results/` ) |
+| Report (10 pages max, PDF) | (`report/report.pdf`) |
+| Slides (12 max) | submitted on the course platform (`report/slides.pdf`) |
+| 2-minute demo video of the app | `demo/demo.mp4` |
+| Code walkthrough video | `demo/code_demo.mp4` |
 
 ## Repository structure
 
@@ -46,7 +47,9 @@ avisLab/
 │   └── app_colab.ipynb            # CamemBERT sentiment + LLM aspects for the app reviews, Colab GPU (Mission 4)
 ├── results/                       # scores.csv (one row per model), predictions, LLM outputs and scores
 ├── app/app.py                     # Mission 4: Gradio summary-sheet app
-└── demo/demo.mp4                  # backup video of the app (1 min 40)
+└── demo/
+    ├── demo.mp4                   # backup video of the app (1 min 40)
+    └── code_demo.mp4              # walkthrough of the code
 ```
 
 ## Installation
@@ -61,6 +64,14 @@ pip install -r requirements.txt
 
 No API key is needed: every model (CamemBERT, Qwen2.5, CamemBERT-NER) runs locally and is downloaded from the Hugging Face Hub on first use.
 
+**Quick start (demo app only):** after the installation, from the `avisLab/` folder with the virtual environment activated:
+
+```bash
+python app/app.py                 # then open http://127.0.0.1:7860
+```
+
+If you get `ModuleNotFoundError` (e.g. `No module named 'gradio'`), the script is running with a Python that is not the virtual environment: activate `.venv` first, or in VS Code choose *Python: Select Interpreter* and select `.venv`.
+
 ## Reproducing the results
 
 Run everything from the `avisLab/` folder. The split is fixed (`data/split_ids.json`) and every script uses seed 42.
@@ -73,7 +84,7 @@ Run everything from the `avisLab/` folder. The split is fixed (`data/split_ids.j
 | 3 | Keyword baseline for aspects (no LLM) | `python src/aspects_keywords.py` (writes `results/aspects_keywords.jsonl`, `results/aspects_keywords_bootstrap.csv`, row `keywords` of `results/llm_scores.csv`) | ~10 s (CPU) |
 | 3 | LLM aspects, zero-shot + few-shot | `notebooks/llm_colab.ipynb` on Colab, or `python src/aspects_llm.py --mode both` | ~15 min (T4) / ~2.5 h (CPU), outputs cached |
 | 4 | App data (books with ≥ 6 reviews) | `python src/app_data.py`, then `notebooks/app_colab.ipynb` on Colab | ~1 min (CPU) + ~40 min (T4) |
-| 4 | **Demo app** | `python src/app_data.py` once (writes `data/app_reviews.csv`, not committed), then `python app/app.py` and open http://127.0.0.1:7860 | starts in ~15 s |
+| 4 | **Demo app** | `python app/app.py` and open http://127.0.0.1:7860 (on the first run it builds `data/app_reviews.csv` itself, not committed) | ~1 min the first time, then ~15 s |
 
 Quick checks (nothing is saved): `python src/baseline.py --quick` (~1.5 min) and `python src/finetune.py --debug` (300 training reviews, 1 epoch, ~5 min on CPU).
 
